@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 I’m a software developer who enjoys building clean, scalable systems with a strong focus on fundamentals and real-world problem solving. I work across backend and full-stack development, and I like understanding how frameworks and platforms work under the hood rather than relying on abstractions. I learn fast, value clean code, and prefer building small, working systems to truly understand complex ideas.<br>
 
 
